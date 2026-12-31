@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:57:32.516Z",
+  "updatedAt": "2026-12-31T07:52:10.689Z",
   "towns": {
     "Pelham": [
       {
@@ -17,7 +17,7 @@
         "listDate": "2026-12-26T05:47:40.000000Z",
         "lastSoldPrice": 287000,
         "lastSoldDate": "2025-10-27",
-        "daysOnMarket": 4
+        "daysOnMarket": 5
       },
       {
         "id": "3324400249",
@@ -51,7 +51,7 @@
         "listDate": "2026-12-22T06:03:16.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 8
+        "daysOnMarket": 9
       },
       {
         "id": "3796747996",
@@ -85,7 +85,7 @@
         "listDate": "2026-12-04T05:48:28.000000Z",
         "lastSoldPrice": 370000,
         "lastSoldDate": "2001-07-19",
-        "daysOnMarket": 26
+        "daysOnMarket": 27
       },
       {
         "id": "9974095539",
@@ -261,10 +261,27 @@
         "listDate": "2026-09-09T04:37:10.000000Z",
         "lastSoldPrice": 625000,
         "lastSoldDate": "2023-04-21",
-        "daysOnMarket": 112
+        "daysOnMarket": 113
       }
     ],
     "Bronxville": [
+      {
+        "id": "3516541154",
+        "town": "Bronxville",
+        "address": "17 Beechtree Ln Apt 2E, Bronxville",
+        "price": 1075000,
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1622,
+        "type": "coop",
+        "status": "for_sale",
+        "link": "https://www.realtor.com/realestateandhomes-detail/17-Beechtree-Ln-Apt-2E_Bronxville_NY_10708_M35165-41154",
+        "openHouses": [],
+        "listDate": "2026-12-30T22:03:46.000000Z",
+        "lastSoldPrice": null,
+        "lastSoldDate": null,
+        "daysOnMarket": 0
+      },
       {
         "id": "3332465282",
         "town": "Bronxville",
@@ -365,7 +382,7 @@
         "listDate": "2026-12-09T05:48:00.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 21
+        "daysOnMarket": 22
       },
       {
         "id": "3431953120",
@@ -399,7 +416,7 @@
         "listDate": "2026-12-04T05:32:35.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 26
+        "daysOnMarket": 27
       },
       {
         "id": "3028158596",
@@ -433,7 +450,7 @@
         "listDate": "2026-11-20T05:47:58.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 40
+        "daysOnMarket": 41
       },
       {
         "id": "3023947178",
@@ -450,7 +467,7 @@
         "listDate": "2026-11-19T05:48:33.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 41
+        "daysOnMarket": 42
       },
       {
         "id": "9309989150",
@@ -637,7 +654,7 @@
         "listDate": "2026-11-04T05:34:26.000000Z",
         "lastSoldPrice": 245000,
         "lastSoldDate": "1989-05-17",
-        "daysOnMarket": 56
+        "daysOnMarket": 57
       },
       {
         "id": "4135073106",
@@ -671,7 +688,7 @@
         "listDate": "2026-11-03T01:04:09.000000Z",
         "lastSoldPrice": 1362100,
         "lastSoldDate": "2013-06-07",
-        "daysOnMarket": 57
+        "daysOnMarket": 58
       },
       {
         "id": "9165084664",
@@ -705,7 +722,7 @@
         "listDate": "2026-10-24T04:33:46.000000Z",
         "lastSoldPrice": 120000,
         "lastSoldDate": "2000-04-24",
-        "daysOnMarket": 67
+        "daysOnMarket": 68
       },
       {
         "id": "9777842135",
@@ -722,7 +739,7 @@
         "listDate": "2026-10-24T03:47:29.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 67
+        "daysOnMarket": 68
       },
       {
         "id": "3868351646",
@@ -756,7 +773,7 @@
         "listDate": "2026-10-21T04:34:08.000000Z",
         "lastSoldPrice": 250000,
         "lastSoldDate": "2022-07-15",
-        "daysOnMarket": 70
+        "daysOnMarket": 71
       },
       {
         "id": "9414720745",
@@ -790,7 +807,7 @@
         "listDate": "2026-10-17T04:35:19.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 74
+        "daysOnMarket": 75
       },
       {
         "id": "9403499343",
@@ -858,7 +875,7 @@
         "listDate": "2026-10-14T04:35:10.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 77
+        "daysOnMarket": 78
       },
       {
         "id": "9132666679",
@@ -960,7 +977,7 @@
         "listDate": "2026-09-30T04:32:21.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 91
+        "daysOnMarket": 92
       },
       {
         "id": "9269970593",
@@ -1097,23 +1114,6 @@
         "lastSoldPrice": null,
         "lastSoldDate": null,
         "daysOnMarket": 124
-      },
-      {
-        "id": "9725340357",
-        "town": "Bronxville",
-        "address": "1470 Midland Ave Apt 5L, Bronxville",
-        "price": 199000,
-        "beds": 1,
-        "baths": 1,
-        "sqft": 950,
-        "type": "coop",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/1470-Midland-Ave-Apt-5L_Bronxville_NY_10708_M97253-40357",
-        "openHouses": [],
-        "listDate": "2026-08-28T04:53:04.000000Z",
-        "lastSoldPrice": null,
-        "lastSoldDate": null,
-        "daysOnMarket": 124
       }
     ],
     "Scarsdale": [
@@ -1166,7 +1166,7 @@
         "listDate": "2026-12-19T01:17:30.000000Z",
         "lastSoldPrice": 837375,
         "lastSoldDate": "2025-12-05",
-        "daysOnMarket": 11
+        "daysOnMarket": 12
       },
       {
         "id": "3266068380",
@@ -1251,7 +1251,7 @@
         "listDate": "2026-12-09T05:48:00.000000Z",
         "lastSoldPrice": 1420000,
         "lastSoldDate": "2022-06-06",
-        "daysOnMarket": 21
+        "daysOnMarket": 22
       },
       {
         "id": "3325735525",
@@ -1268,7 +1268,7 @@
         "listDate": "2026-12-09T05:48:00.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 21
+        "daysOnMarket": 22
       },
       {
         "id": "4923064396",
@@ -1353,7 +1353,7 @@
         "listDate": "2026-11-06T05:34:18.000000Z",
         "lastSoldPrice": 1477000,
         "lastSoldDate": "2006-10-11",
-        "daysOnMarket": 54
+        "daysOnMarket": 55
       },
       {
         "id": "9082649267",
@@ -1370,7 +1370,7 @@
         "listDate": "2026-11-05T03:04:21.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 55
+        "daysOnMarket": 56
       },
       {
         "id": "9609174701",
@@ -1455,7 +1455,7 @@
         "listDate": "2026-11-02T06:45:36.000000Z",
         "lastSoldPrice": 630000,
         "lastSoldDate": "2021-03-09",
-        "daysOnMarket": 58
+        "daysOnMarket": 59
       },
       {
         "id": "4076627943",
@@ -1489,7 +1489,7 @@
         "listDate": "2026-10-28T04:34:17.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 63
+        "daysOnMarket": 64
       },
       {
         "id": "4610218031",
@@ -1523,7 +1523,7 @@
         "listDate": "2026-10-23T04:34:47.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 68
+        "daysOnMarket": 69
       },
       {
         "id": "3920900414",
@@ -1710,7 +1710,7 @@
         "listDate": "2026-09-25T04:35:48.000000Z",
         "lastSoldPrice": 535000,
         "lastSoldDate": "2000-09-18",
-        "daysOnMarket": 96
+        "daysOnMarket": 97
       },
       {
         "id": "4294684148",
@@ -1727,7 +1727,7 @@
         "listDate": "2026-09-24T04:33:30.000000Z",
         "lastSoldPrice": 840000,
         "lastSoldDate": "2007-02-22",
-        "daysOnMarket": 97
+        "daysOnMarket": 98
       },
       {
         "id": "4869691342",
@@ -1778,7 +1778,7 @@
         "listDate": "2026-09-17T04:36:31.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 104
+        "daysOnMarket": 105
       },
       {
         "id": "3072685101",
@@ -1798,23 +1798,6 @@
         "daysOnMarket": 105
       },
       {
-        "id": "4009305288",
-        "town": "Scarsdale",
-        "address": "30 Hidden Ridge Ct, Scarsdale",
-        "price": 1198000,
-        "beds": 3,
-        "baths": 3,
-        "sqft": 2500,
-        "type": "condos",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/30-Hidden-Ridge-Ct_Scarsdale_NY_10583_M40093-05288",
-        "openHouses": [],
-        "listDate": "2026-09-16T04:35:28.000000Z",
-        "lastSoldPrice": 760000,
-        "lastSoldDate": "2015-06-05",
-        "daysOnMarket": 105
-      },
-      {
         "id": "3922768116",
         "town": "Scarsdale",
         "address": "109 Mamaroneck Rd, Scarsdale",
@@ -1829,7 +1812,24 @@
         "listDate": "2026-09-16T04:35:28.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 105
+        "daysOnMarket": 106
+      },
+      {
+        "id": "4009305288",
+        "town": "Scarsdale",
+        "address": "30 Hidden Ridge Ct, Scarsdale",
+        "price": 1198000,
+        "beds": 3,
+        "baths": 3,
+        "sqft": 2500,
+        "type": "condos",
+        "status": "for_sale",
+        "link": "https://www.realtor.com/realestateandhomes-detail/30-Hidden-Ridge-Ct_Scarsdale_NY_10583_M40093-05288",
+        "openHouses": [],
+        "listDate": "2026-09-16T04:35:28.000000Z",
+        "lastSoldPrice": 760000,
+        "lastSoldDate": "2015-06-05",
+        "daysOnMarket": 106
       },
       {
         "id": "3054773787",
@@ -1914,7 +1914,7 @@
         "listDate": "2026-08-28T04:53:04.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 124
+        "daysOnMarket": 125
       },
       {
         "id": "9233291593",
@@ -1984,7 +1984,7 @@
         "listDate": "2026-12-05T05:33:12.000000Z",
         "lastSoldPrice": 579000,
         "lastSoldDate": "2011-06-20",
-        "daysOnMarket": 25
+        "daysOnMarket": 26
       },
       {
         "id": "4733820358",
@@ -2001,7 +2001,7 @@
         "listDate": "2026-11-05T05:48:56.000000Z",
         "lastSoldPrice": 639000,
         "lastSoldDate": "2007-07-09",
-        "daysOnMarket": 55
+        "daysOnMarket": 56
       },
       {
         "id": "3264546774",
@@ -2190,7 +2190,7 @@
         "listDate": "2026-09-09T04:37:10.000000Z",
         "lastSoldPrice": 1951000,
         "lastSoldDate": "2005-03-31",
-        "daysOnMarket": 112
+        "daysOnMarket": 113
       },
       {
         "id": "3040908778",
@@ -2294,7 +2294,7 @@
         "listDate": "2026-11-18T05:34:17.000000Z",
         "lastSoldPrice": 135500,
         "lastSoldDate": "1978-06-30",
-        "daysOnMarket": 42
+        "daysOnMarket": 43
       },
       {
         "id": "4820045586",
@@ -2311,7 +2311,7 @@
         "listDate": "2026-11-13T05:48:07.000000Z",
         "lastSoldPrice": 1240000,
         "lastSoldDate": "2015-05-07",
-        "daysOnMarket": 47
+        "daysOnMarket": 48
       },
       {
         "id": "9342463279",
@@ -2345,7 +2345,7 @@
         "listDate": "2026-10-23T04:34:47.000000Z",
         "lastSoldPrice": 640000,
         "lastSoldDate": "2022-04-21",
-        "daysOnMarket": 68
+        "daysOnMarket": 69
       },
       {
         "id": "3136837611",
@@ -2466,7 +2466,7 @@
         "listDate": "2026-12-30T05:03:31.000000Z",
         "lastSoldPrice": 345000,
         "lastSoldDate": "2002-05-09",
-        "daysOnMarket": 0
+        "daysOnMarket": 1
       },
       {
         "id": "3658708648",
@@ -2568,7 +2568,7 @@
         "listDate": "2026-10-12T04:34:08.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 79
+        "daysOnMarket": 80
       },
       {
         "id": "3154412216",
@@ -2605,57 +2605,6 @@
         "daysOnMarket": 98
       },
       {
-        "id": "4218112785",
-        "town": "Dobbs Ferry",
-        "address": "57 King St, Dobbs Ferry",
-        "price": 839000,
-        "beds": 4,
-        "baths": 2,
-        "sqft": 1627,
-        "type": "single family",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/57-King-St_Dobbs-Ferry_NY_10522_M42181-12785",
-        "openHouses": [],
-        "listDate": "2026-09-18T04:49:36.000000Z",
-        "lastSoldPrice": null,
-        "lastSoldDate": null,
-        "daysOnMarket": 103
-      },
-      {
-        "id": "9406493654",
-        "town": "Dobbs Ferry",
-        "address": "41 Cedar St Unit 10, Dobbs Ferry",
-        "price": 2094750,
-        "beds": 2,
-        "baths": 3,
-        "sqft": 1706,
-        "type": "condos",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-10_Dobbs-Ferry_NY_10522_M94064-93654",
-        "openHouses": [],
-        "listDate": "2026-09-08T04:49:07.000000Z",
-        "lastSoldPrice": null,
-        "lastSoldDate": null,
-        "daysOnMarket": 113
-      },
-      {
-        "id": "9196182929",
-        "town": "Dobbs Ferry",
-        "address": "41 Cedar St Unit 6, Dobbs Ferry",
-        "price": 1984500,
-        "beds": 2,
-        "baths": 3,
-        "sqft": 1582,
-        "type": "condos",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-6_Dobbs-Ferry_NY_10522_M91961-82929",
-        "openHouses": [],
-        "listDate": "2026-09-08T04:49:07.000000Z",
-        "lastSoldPrice": null,
-        "lastSoldDate": null,
-        "daysOnMarket": 113
-      },
-      {
         "id": "9081300976",
         "town": "Dobbs Ferry",
         "address": "41 Cedar St Unit 5, Dobbs Ferry",
@@ -2670,7 +2619,7 @@
         "listDate": "2026-09-08T04:49:07.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 113
+        "daysOnMarket": 114
       },
       {
         "id": "9706945168",
@@ -2687,24 +2636,24 @@
         "listDate": "2026-09-08T04:49:07.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 113
+        "daysOnMarket": 114
       },
       {
-        "id": "9925472015",
+        "id": "9406493654",
         "town": "Dobbs Ferry",
-        "address": "41 Cedar St Unit 9, Dobbs Ferry",
-        "price": 1674750,
+        "address": "41 Cedar St Unit 10, Dobbs Ferry",
+        "price": 2094750,
         "beds": 2,
         "baths": 3,
-        "sqft": 1547,
+        "sqft": 1706,
         "type": "condos",
         "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-9_Dobbs-Ferry_NY_10522_M99254-72015",
+        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-10_Dobbs-Ferry_NY_10522_M94064-93654",
         "openHouses": [],
         "listDate": "2026-09-08T04:49:07.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 113
+        "daysOnMarket": 114
       },
       {
         "id": "9282242166",
@@ -2721,7 +2670,41 @@
         "listDate": "2026-09-08T04:49:07.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 113
+        "daysOnMarket": 114
+      },
+      {
+        "id": "9196182929",
+        "town": "Dobbs Ferry",
+        "address": "41 Cedar St Unit 6, Dobbs Ferry",
+        "price": 1984500,
+        "beds": 2,
+        "baths": 3,
+        "sqft": 1582,
+        "type": "condos",
+        "status": "for_sale",
+        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-6_Dobbs-Ferry_NY_10522_M91961-82929",
+        "openHouses": [],
+        "listDate": "2026-09-08T04:49:07.000000Z",
+        "lastSoldPrice": null,
+        "lastSoldDate": null,
+        "daysOnMarket": 114
+      },
+      {
+        "id": "9925472015",
+        "town": "Dobbs Ferry",
+        "address": "41 Cedar St Unit 9, Dobbs Ferry",
+        "price": 1674750,
+        "beds": 2,
+        "baths": 3,
+        "sqft": 1547,
+        "type": "condos",
+        "status": "for_sale",
+        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-9_Dobbs-Ferry_NY_10522_M99254-72015",
+        "openHouses": [],
+        "listDate": "2026-09-08T04:49:07.000000Z",
+        "lastSoldPrice": null,
+        "lastSoldDate": null,
+        "daysOnMarket": 114
       },
       {
         "id": "9951886271",
@@ -2738,58 +2721,7 @@
         "listDate": "2026-09-08T04:49:07.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 113
-      },
-      {
-        "id": "9773568968",
-        "town": "Dobbs Ferry",
-        "address": "41 Cedar St Unit 11, Dobbs Ferry",
-        "price": 2047500,
-        "beds": 2,
-        "baths": 3,
-        "sqft": 1612,
-        "type": "condos",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-11_Dobbs-Ferry_NY_10522_M97735-68968",
-        "openHouses": [],
-        "listDate": "2026-09-08T04:49:07.000000Z",
-        "lastSoldPrice": null,
-        "lastSoldDate": null,
-        "daysOnMarket": 113
-      },
-      {
-        "id": "9721216213",
-        "town": "Dobbs Ferry",
-        "address": "41 Cedar St Unit 7, Dobbs Ferry",
-        "price": 1716750,
-        "beds": 2,
-        "baths": 3,
-        "sqft": 1372,
-        "type": "condos",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-7_Dobbs-Ferry_NY_10522_M97212-16213",
-        "openHouses": [],
-        "listDate": "2026-09-08T04:49:07.000000Z",
-        "lastSoldPrice": null,
-        "lastSoldDate": null,
-        "daysOnMarket": 113
-      },
-      {
-        "id": "9748360644",
-        "town": "Dobbs Ferry",
-        "address": "41 Cedar St Unit 3, Dobbs Ferry",
-        "price": 1496250,
-        "beds": 2,
-        "baths": 2,
-        "sqft": 1220,
-        "type": "condos",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-Unit-3_Dobbs-Ferry_NY_10522_M97483-60644",
-        "openHouses": [],
-        "listDate": "2026-09-08T04:49:07.000000Z",
-        "lastSoldPrice": null,
-        "lastSoldDate": null,
-        "daysOnMarket": 113
+        "daysOnMarket": 114
       },
       {
         "id": "9938527681",
@@ -2806,7 +2738,41 @@
         "listDate": "2026-09-08T04:49:07.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 113
+        "daysOnMarket": 114
+      },
+      {
+        "id": "9721216213",
+        "town": "Dobbs Ferry",
+        "address": "41 Cedar St Unit 7, Dobbs Ferry",
+        "price": 1716750,
+        "beds": 2,
+        "baths": 3,
+        "sqft": 1372,
+        "type": "condos",
+        "status": "for_sale",
+        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-7_Dobbs-Ferry_NY_10522_M97212-16213",
+        "openHouses": [],
+        "listDate": "2026-09-08T04:49:07.000000Z",
+        "lastSoldPrice": null,
+        "lastSoldDate": null,
+        "daysOnMarket": 114
+      },
+      {
+        "id": "9773568968",
+        "town": "Dobbs Ferry",
+        "address": "41 Cedar St Unit 11, Dobbs Ferry",
+        "price": 2047500,
+        "beds": 2,
+        "baths": 3,
+        "sqft": 1612,
+        "type": "condos",
+        "status": "for_sale",
+        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-11_Dobbs-Ferry_NY_10522_M97735-68968",
+        "openHouses": [],
+        "listDate": "2026-09-08T04:49:07.000000Z",
+        "lastSoldPrice": null,
+        "lastSoldDate": null,
+        "daysOnMarket": 114
       },
       {
         "id": "9733215568",
@@ -2823,7 +2789,24 @@
         "listDate": "2026-09-08T04:49:07.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 113
+        "daysOnMarket": 114
+      },
+      {
+        "id": "9748360644",
+        "town": "Dobbs Ferry",
+        "address": "41 Cedar St Unit 3, Dobbs Ferry",
+        "price": 1496250,
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1220,
+        "type": "condos",
+        "status": "for_sale",
+        "link": "https://www.realtor.com/realestateandhomes-detail/41-Cedar-St-Unit-3_Dobbs-Ferry_NY_10522_M97483-60644",
+        "openHouses": [],
+        "listDate": "2026-09-08T04:49:07.000000Z",
+        "lastSoldPrice": null,
+        "lastSoldDate": null,
+        "daysOnMarket": 114
       },
       {
         "id": "9403597490",
@@ -2857,7 +2840,7 @@
         "listDate": "2026-08-15T04:52:26.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 137
+        "daysOnMarket": 138
       },
       {
         "id": "4839257143",
@@ -2995,7 +2978,7 @@
         "listDate": "2026-12-07T05:47:58.000000Z",
         "lastSoldPrice": 427000,
         "lastSoldDate": "2001-08-07",
-        "daysOnMarket": 23
+        "daysOnMarket": 24
       },
       {
         "id": "9309892808",
@@ -3012,7 +2995,7 @@
         "listDate": "2026-12-04T05:48:28.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 26
+        "daysOnMarket": 27
       },
       {
         "id": "9609795643",
@@ -3046,7 +3029,7 @@
         "listDate": "2026-11-07T05:47:44.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 53
+        "daysOnMarket": 54
       },
       {
         "id": "4120146920",
@@ -3114,7 +3097,7 @@
         "listDate": "2026-10-23T07:31:59.000000Z",
         "lastSoldPrice": 985000,
         "lastSoldDate": "2018-08-27",
-        "daysOnMarket": 68
+        "daysOnMarket": 69
       },
       {
         "id": "4225173075",
@@ -3165,7 +3148,7 @@
         "listDate": "2026-10-02T04:35:22.000000Z",
         "lastSoldPrice": 67500,
         "lastSoldDate": "1994-02-08",
-        "daysOnMarket": 89
+        "daysOnMarket": 90
       },
       {
         "id": "9996043654",
@@ -3182,7 +3165,7 @@
         "listDate": "2026-09-14T04:49:13.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 107
+        "daysOnMarket": 108
       },
       {
         "id": "9040915670",
@@ -3199,7 +3182,7 @@
         "listDate": "2026-09-12T04:40:21.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 109
+        "daysOnMarket": 110
       },
       {
         "id": "3545164396",
@@ -3320,7 +3303,7 @@
         "listDate": "2026-12-10T05:47:43.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 20
+        "daysOnMarket": 21
       },
       {
         "id": "3880627640",
@@ -3456,7 +3439,7 @@
         "listDate": "2026-11-09T05:47:57.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 51
+        "daysOnMarket": 52
       },
       {
         "id": "9943715286",
@@ -3524,7 +3507,7 @@
         "listDate": "2026-10-30T04:32:50.000000Z",
         "lastSoldPrice": 225000,
         "lastSoldDate": "1994-02-03",
-        "daysOnMarket": 61
+        "daysOnMarket": 62
       },
       {
         "id": "4121380548",
@@ -3575,7 +3558,7 @@
         "listDate": "2026-10-29T04:35:02.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 62
+        "daysOnMarket": 63
       },
       {
         "id": "3544906683",
@@ -3604,7 +3587,7 @@
         "listDate": "2026-10-28T01:40:22.000000Z",
         "lastSoldPrice": 270000,
         "lastSoldDate": "1996-10-31",
-        "daysOnMarket": 63
+        "daysOnMarket": 64
       },
       {
         "id": "4321796787",
@@ -3672,7 +3655,7 @@
         "listDate": "2026-10-19T04:33:36.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 72
+        "daysOnMarket": 73
       },
       {
         "id": "3868663042",
@@ -3706,7 +3689,7 @@
         "listDate": "2026-09-26T02:47:08.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 95
+        "daysOnMarket": 96
       },
       {
         "id": "3425493761",
@@ -3808,7 +3791,7 @@
         "listDate": "2026-09-14T04:49:13.000000Z",
         "lastSoldPrice": 540000,
         "lastSoldDate": "2009-10-26",
-        "daysOnMarket": 107
+        "daysOnMarket": 108
       },
       {
         "id": "3512702151",
@@ -3825,7 +3808,7 @@
         "listDate": "2026-09-14T04:49:13.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 107
+        "daysOnMarket": 108
       },
       {
         "id": "4341169299",
@@ -3876,7 +3859,7 @@
         "listDate": "2026-09-05T04:33:45.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 116
+        "daysOnMarket": 117
       },
       {
         "id": "3947315702",
@@ -3944,7 +3927,7 @@
         "listDate": "2026-08-05T04:52:07.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 147
+        "daysOnMarket": 148
       },
       {
         "id": "4715831361",
@@ -3978,7 +3961,7 @@
         "listDate": "2026-07-24T04:17:39.000000Z",
         "lastSoldPrice": 940000,
         "lastSoldDate": "2021-12-09",
-        "daysOnMarket": 159
+        "daysOnMarket": 160
       },
       {
         "id": "4297164975",
@@ -4235,7 +4218,7 @@
         "listDate": "2026-10-26T04:33:54.000000Z",
         "lastSoldPrice": 280000,
         "lastSoldDate": "1996-07-15",
-        "daysOnMarket": 65
+        "daysOnMarket": 66
       },
       {
         "id": "3126149287",
@@ -4252,7 +4235,7 @@
         "listDate": "2026-10-09T04:36:11.000000Z",
         "lastSoldPrice": 200000,
         "lastSoldDate": "1995-01-17",
-        "daysOnMarket": 82
+        "daysOnMarket": 83
       },
       {
         "id": "4056880569",
@@ -4269,7 +4252,7 @@
         "listDate": "2026-10-08T04:18:48.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 83
+        "daysOnMarket": 84
       },
       {
         "id": "4909798943",
@@ -4303,7 +4286,7 @@
         "listDate": "2026-08-01T01:03:55.000000Z",
         "lastSoldPrice": 950000,
         "lastSoldDate": "1993-10-05",
-        "daysOnMarket": 151
+        "daysOnMarket": 152
       },
       {
         "id": "9000575077",
@@ -4354,7 +4337,7 @@
         "listDate": "2025-09-04T01:03:56.000000Z",
         "lastSoldPrice": 900000,
         "lastSoldDate": "1993-12-22",
-        "daysOnMarket": 482
+        "daysOnMarket": 483
       },
       {
         "id": "3498190935",
@@ -4375,6 +4358,23 @@
       }
     ],
     "Hastings-on-Hudson": [
+      {
+        "id": "4536005795",
+        "town": "Hastings-on-Hudson",
+        "address": "59 Clarewood Dr, Hastings On Hudson",
+        "price": 1099000,
+        "beds": 2,
+        "baths": 4,
+        "sqft": 2662,
+        "type": "single family",
+        "status": "for_sale",
+        "link": "https://www.realtor.com/realestateandhomes-detail/59-Clarewood-Dr_Hastings-on-Hudson_NY_10706_M45360-05795",
+        "openHouses": [],
+        "listDate": "2026-12-30T19:33:02.000000Z",
+        "lastSoldPrice": 622500,
+        "lastSoldDate": "2026-07-29",
+        "daysOnMarket": 0
+      },
       {
         "id": "4876110531",
         "town": "Hastings-on-Hudson",
@@ -4424,7 +4424,7 @@
         "listDate": "2026-10-16T04:35:57.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 75
+        "daysOnMarket": 76
       },
       {
         "id": "9834010026",
@@ -4441,7 +4441,7 @@
         "listDate": "2026-09-01T03:47:45.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 120
+        "daysOnMarket": 121
       },
       {
         "id": "3948036043",
@@ -4475,7 +4475,7 @@
         "listDate": "2026-07-20T04:32:42.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 163
+        "daysOnMarket": 164
       },
       {
         "id": "9648085740",
@@ -4615,7 +4615,7 @@
         "listDate": "2026-12-16T05:32:50.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 14
+        "daysOnMarket": 15
       },
       {
         "id": "4983730201",
@@ -4632,7 +4632,7 @@
         "listDate": "2026-11-20T05:47:58.000000Z",
         "lastSoldPrice": 2373000,
         "lastSoldDate": "2017-08-14",
-        "daysOnMarket": 40
+        "daysOnMarket": 41
       },
       {
         "id": "4481896870",
@@ -4683,7 +4683,7 @@
         "listDate": "2026-10-07T04:34:09.000000Z",
         "lastSoldPrice": 415000,
         "lastSoldDate": "2017-10-27",
-        "daysOnMarket": 84
+        "daysOnMarket": 85
       },
       {
         "id": "4552927008",
@@ -4717,7 +4717,7 @@
         "listDate": "2026-10-02T04:35:22.000000Z",
         "lastSoldPrice": 650000,
         "lastSoldDate": "2020-04-16",
-        "daysOnMarket": 89
+        "daysOnMarket": 90
       },
       {
         "id": "4088431677",
@@ -4940,7 +4940,7 @@
         "listDate": "2026-11-26T03:17:54.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 34
+        "daysOnMarket": 35
       },
       {
         "id": "9005369895",
@@ -5059,7 +5059,7 @@
         "listDate": "2026-10-29T04:35:02.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 62
+        "daysOnMarket": 63
       },
       {
         "id": "3907641995",
@@ -5076,7 +5076,7 @@
         "listDate": "2026-10-07T04:34:09.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 84
+        "daysOnMarket": 85
       },
       {
         "id": "4340108886",
@@ -5093,7 +5093,7 @@
         "listDate": "2026-09-11T04:48:34.000000Z",
         "lastSoldPrice": 235000,
         "lastSoldDate": "1994-11-21",
-        "daysOnMarket": 110
+        "daysOnMarket": 111
       },
       {
         "id": "4740439753",
@@ -5127,7 +5127,7 @@
         "listDate": "2026-08-07T04:55:42.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 145
+        "daysOnMarket": 146
       },
       {
         "id": "3938541759",
@@ -5277,7 +5277,7 @@
         "listDate": "2026-12-18T05:47:18.000000Z",
         "lastSoldPrice": 550000,
         "lastSoldDate": "2017-08-22",
-        "daysOnMarket": 12
+        "daysOnMarket": 13
       },
       {
         "id": "9083470928",
@@ -5294,7 +5294,7 @@
         "listDate": "2026-12-17T05:32:47.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 13
+        "daysOnMarket": 14
       },
       {
         "id": "9141353395",
@@ -5413,7 +5413,7 @@
         "listDate": "2026-11-12T05:33:38.000000Z",
         "lastSoldPrice": 285500,
         "lastSoldDate": "2026-04-07",
-        "daysOnMarket": 48
+        "daysOnMarket": 49
       },
       {
         "id": "9958548484",
@@ -5481,7 +5481,7 @@
         "listDate": "2026-10-08T04:35:39.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 83
+        "daysOnMarket": 84
       },
       {
         "id": "9936175825",
@@ -5498,7 +5498,7 @@
         "listDate": "2026-10-07T04:34:09.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 84
+        "daysOnMarket": 85
       },
       {
         "id": "9899875699",
@@ -5549,7 +5549,7 @@
         "listDate": "2026-09-14T04:49:13.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 107
+        "daysOnMarket": 108
       },
       {
         "id": "9635910748",
@@ -5600,7 +5600,7 @@
         "listDate": "2026-08-28T02:47:15.000000Z",
         "lastSoldPrice": 70000,
         "lastSoldDate": "1993-01-04",
-        "daysOnMarket": 124
+        "daysOnMarket": 125
       },
       {
         "id": "4540482080",
@@ -5702,7 +5702,7 @@
         "listDate": "2024-09-05T04:45:32.000000Z",
         "lastSoldPrice": 420000,
         "lastSoldDate": "2024-12-03",
-        "daysOnMarket": 846
+        "daysOnMarket": 847
       },
       {
         "id": "3450581507",
@@ -5806,7 +5806,7 @@
         "listDate": "2026-12-19T05:31:59.000000Z",
         "lastSoldPrice": 450000,
         "lastSoldDate": "2006-06-16",
-        "daysOnMarket": 11
+        "daysOnMarket": 12
       },
       {
         "id": "3277711801",
@@ -5823,7 +5823,7 @@
         "listDate": "2026-12-16T05:32:50.000000Z",
         "lastSoldPrice": 320000,
         "lastSoldDate": "2001-02-28",
-        "daysOnMarket": 14
+        "daysOnMarket": 15
       },
       {
         "id": "9798960530",
@@ -5857,7 +5857,7 @@
         "listDate": "2026-12-12T05:32:46.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 18
+        "daysOnMarket": 19
       },
       {
         "id": "4055048393",
@@ -5891,7 +5891,7 @@
         "listDate": "2026-12-08T03:17:13.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 22
+        "daysOnMarket": 23
       },
       {
         "id": "4418277057",
@@ -5908,7 +5908,7 @@
         "listDate": "2026-12-05T05:33:12.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 25
+        "daysOnMarket": 26
       },
       {
         "id": "4869471291",
@@ -5942,7 +5942,7 @@
         "listDate": "2026-12-01T05:33:20.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 29
+        "daysOnMarket": 30
       },
       {
         "id": "3645973845",
@@ -5993,7 +5993,7 @@
         "listDate": "2026-11-24T01:32:35.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 36
+        "daysOnMarket": 37
       },
       {
         "id": "3872222717",
@@ -6013,16 +6013,16 @@
         "daysOnMarket": 38
       },
       {
-        "id": "3970022949",
+        "id": "9419684560",
         "town": "Mount Vernon",
-        "address": "154 Pearsall Dr Apt 1H, Mount Vernon",
-        "price": 110000,
-        "beds": 1,
-        "baths": 1,
-        "sqft": 650,
+        "address": "171 Pearsall Dr Units 6E & 6F, Mount Vernon",
+        "price": 230000,
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1350,
         "type": "coop",
         "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/154-Pearsall-Dr-Apt-1H_Mount-Vernon_NY_10552_M39700-22949",
+        "link": "https://www.realtor.com/realestateandhomes-detail/171-Pearsall-Dr-6E6F_Mount-Vernon_NY_10552_M94196-84560",
         "openHouses": [],
         "listDate": "2026-11-19T20:47:10.000000Z",
         "lastSoldPrice": null,
@@ -6047,16 +6047,16 @@
         "daysOnMarket": 41
       },
       {
-        "id": "9419684560",
+        "id": "3970022949",
         "town": "Mount Vernon",
-        "address": "171 Pearsall Dr Units 6E & 6F, Mount Vernon",
-        "price": 230000,
-        "beds": 2,
-        "baths": 2,
-        "sqft": 1350,
+        "address": "154 Pearsall Dr Apt 1H, Mount Vernon",
+        "price": 110000,
+        "beds": 1,
+        "baths": 1,
+        "sqft": 650,
         "type": "coop",
         "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/171-Pearsall-Dr-6E6F_Mount-Vernon_NY_10552_M94196-84560",
+        "link": "https://www.realtor.com/realestateandhomes-detail/154-Pearsall-Dr-Apt-1H_Mount-Vernon_NY_10552_M39700-22949",
         "openHouses": [],
         "listDate": "2026-11-19T20:47:10.000000Z",
         "lastSoldPrice": null,
@@ -6079,6 +6079,23 @@
         "lastSoldPrice": null,
         "lastSoldDate": null,
         "daysOnMarket": 42
+      },
+      {
+        "id": "4174127021",
+        "town": "Mount Vernon",
+        "address": "526 N Terrace Ave, Mount Vernon",
+        "price": 849000,
+        "beds": 4,
+        "baths": 3,
+        "sqft": null,
+        "type": "multi family",
+        "status": "for_sale",
+        "link": "https://www.realtor.com/realestateandhomes-detail/526-N-Terrace-Ave_Mount-Vernon_NY_10552_M41741-27021",
+        "openHouses": [],
+        "listDate": "2026-11-17T18:50:51.000000Z",
+        "lastSoldPrice": 41666,
+        "lastSoldDate": "2009-10-20",
+        "daysOnMarket": 43
       },
       {
         "id": "4326477072",
@@ -6112,23 +6129,6 @@
         "listDate": "2026-11-17T18:50:51.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 43
-      },
-      {
-        "id": "4174127021",
-        "town": "Mount Vernon",
-        "address": "526 N Terrace Ave, Mount Vernon",
-        "price": 849000,
-        "beds": 4,
-        "baths": 3,
-        "sqft": null,
-        "type": "multi family",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/526-N-Terrace-Ave_Mount-Vernon_NY_10552_M41741-27021",
-        "openHouses": [],
-        "listDate": "2026-11-17T18:50:51.000000Z",
-        "lastSoldPrice": 41666,
-        "lastSoldDate": "2009-10-20",
         "daysOnMarket": 43
       },
       {
@@ -6197,7 +6197,7 @@
         "listDate": "2026-11-06T05:34:18.000000Z",
         "lastSoldPrice": 334000,
         "lastSoldDate": "1998-08-24",
-        "daysOnMarket": 54
+        "daysOnMarket": 55
       },
       {
         "id": "3517670290",
@@ -6277,7 +6277,7 @@
         "listDate": "2026-11-02T03:17:23.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 58
+        "daysOnMarket": 59
       },
       {
         "id": "9546827269",
@@ -6413,7 +6413,7 @@
         "listDate": "2026-10-17T04:35:19.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 74
+        "daysOnMarket": 75
       },
       {
         "id": "9595872471",
@@ -6532,7 +6532,7 @@
         "listDate": "2026-09-22T04:35:05.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 99
+        "daysOnMarket": 100
       },
       {
         "id": "9206010339",
@@ -6755,7 +6755,7 @@
         "listDate": "2026-09-10T02:20:27.000000Z",
         "lastSoldPrice": 330000,
         "lastSoldDate": "2017-05-09",
-        "daysOnMarket": 111
+        "daysOnMarket": 112
       },
       {
         "id": "3968895832",
@@ -6772,7 +6772,7 @@
         "listDate": "2026-09-09T04:37:10.000000Z",
         "lastSoldPrice": 116000,
         "lastSoldDate": "1983-06-24",
-        "daysOnMarket": 112
+        "daysOnMarket": 113
       },
       {
         "id": "4545417632",
@@ -6846,23 +6846,6 @@
         "daysOnMarket": 14
       },
       {
-        "id": "9906580194",
-        "town": "Tarrytown",
-        "address": "38 Andrews Ln, Sleepy Hollow",
-        "price": 1149000,
-        "beds": 2,
-        "baths": 4,
-        "sqft": 1512,
-        "type": "condos",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/38-Andrews-Ln_Sleepy-Hollow_NY_10591_M99065-80194",
-        "openHouses": [],
-        "listDate": "2026-12-15T19:17:53.000000Z",
-        "lastSoldPrice": null,
-        "lastSoldDate": null,
-        "daysOnMarket": 15
-      },
-      {
         "id": "9831029043",
         "town": "Tarrytown",
         "address": "44 Andrews Ln, Sleepy Hollow",
@@ -6873,6 +6856,23 @@
         "type": "condos",
         "status": "for_sale",
         "link": "https://www.realtor.com/realestateandhomes-detail/44-Andrews-Ln_Sleepy-Hollow_NY_10591_M98310-29043",
+        "openHouses": [],
+        "listDate": "2026-12-15T19:17:53.000000Z",
+        "lastSoldPrice": null,
+        "lastSoldDate": null,
+        "daysOnMarket": 15
+      },
+      {
+        "id": "9906580194",
+        "town": "Tarrytown",
+        "address": "38 Andrews Ln, Sleepy Hollow",
+        "price": 1149000,
+        "beds": 2,
+        "baths": 4,
+        "sqft": 1512,
+        "type": "condos",
+        "status": "for_sale",
+        "link": "https://www.realtor.com/realestateandhomes-detail/38-Andrews-Ln_Sleepy-Hollow_NY_10591_M99065-80194",
         "openHouses": [],
         "listDate": "2026-12-15T19:17:53.000000Z",
         "lastSoldPrice": null,
@@ -6911,7 +6911,7 @@
         "listDate": "2026-12-11T06:43:50.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 19
+        "daysOnMarket": 20
       },
       {
         "id": "4055376786",
@@ -7013,7 +7013,7 @@
         "listDate": "2026-11-30T05:34:22.000000Z",
         "lastSoldPrice": 620000,
         "lastSoldDate": "2020-03-04",
-        "daysOnMarket": 30
+        "daysOnMarket": 31
       },
       {
         "id": "9052827880",
@@ -7067,23 +7067,6 @@
         "daysOnMarket": 49
       },
       {
-        "id": "3059902882",
-        "town": "Tarrytown",
-        "address": "281 Carroll Close Unit 281, Tarrytown",
-        "price": 749000,
-        "beds": 2,
-        "baths": 3,
-        "sqft": 1564,
-        "type": "condos",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/281-Carroll-Close_Tarrytown_NY_10591_M30599-02882",
-        "openHouses": [],
-        "listDate": "2026-10-31T13:17:45.000000Z",
-        "lastSoldPrice": 532500,
-        "lastSoldDate": "2018-08-27",
-        "daysOnMarket": 60
-      },
-      {
         "id": "9347987027",
         "town": "Tarrytown",
         "address": "102 Legend Dr Apt 303, Sleepy Hollow",
@@ -7098,7 +7081,7 @@
         "listDate": "2026-10-23T04:34:47.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 68
+        "daysOnMarket": 69
       },
       {
         "id": "3126476486",
@@ -7132,7 +7115,7 @@
         "listDate": "2026-10-10T01:47:34.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 81
+        "daysOnMarket": 82
       },
       {
         "id": "3448920987",
@@ -7166,7 +7149,7 @@
         "listDate": "2026-10-05T01:32:44.000000Z",
         "lastSoldPrice": null,
         "lastSoldDate": null,
-        "daysOnMarket": 86
+        "daysOnMarket": 87
       },
       {
         "id": "3940746747",
@@ -7373,23 +7356,6 @@
         "daysOnMarket": 233
       },
       {
-        "id": "9404772422",
-        "town": "Tarrytown",
-        "address": "16 Carriage Trl, Tarrytown",
-        "price": 2500000,
-        "beds": null,
-        "baths": null,
-        "sqft": null,
-        "type": "land",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/16-Carriage-Trl_Tarrytown_NY_10591_M94047-72422",
-        "openHouses": [],
-        "listDate": "2026-04-03T14:03:52.000000Z",
-        "lastSoldPrice": null,
-        "lastSoldDate": null,
-        "daysOnMarket": 271
-      },
-      {
         "id": "9001086625",
         "town": "Tarrytown",
         "address": "17 Carriage Trl, Tarrytown",
@@ -7400,6 +7366,23 @@
         "type": "land",
         "status": "for_sale",
         "link": "https://www.realtor.com/realestateandhomes-detail/17-Carriage-Trl_Tarrytown_NY_10591_M90010-86625",
+        "openHouses": [],
+        "listDate": "2026-04-03T14:03:52.000000Z",
+        "lastSoldPrice": null,
+        "lastSoldDate": null,
+        "daysOnMarket": 271
+      },
+      {
+        "id": "9404772422",
+        "town": "Tarrytown",
+        "address": "16 Carriage Trl, Tarrytown",
+        "price": 2500000,
+        "beds": null,
+        "baths": null,
+        "sqft": null,
+        "type": "land",
+        "status": "for_sale",
+        "link": "https://www.realtor.com/realestateandhomes-detail/16-Carriage-Trl_Tarrytown_NY_10591_M94047-72422",
         "openHouses": [],
         "listDate": "2026-04-03T14:03:52.000000Z",
         "lastSoldPrice": null,
@@ -7438,7 +7421,7 @@
         "listDate": "2026-02-26T05:35:42.000000Z",
         "lastSoldPrice": 1104400,
         "lastSoldDate": "2011-09-06",
-        "daysOnMarket": 307
+        "daysOnMarket": 308
       },
       {
         "id": "9236574969",
@@ -7473,23 +7456,6 @@
         "lastSoldPrice": null,
         "lastSoldDate": null,
         "daysOnMarket": 441
-      },
-      {
-        "id": "4401967172",
-        "town": "Tarrytown",
-        "address": "51 High St, Tarrytown",
-        "price": 1325000,
-        "beds": 6,
-        "baths": 6,
-        "sqft": null,
-        "type": "multi family",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/51-High-St_Tarrytown_NY_10591_M44019-67172",
-        "openHouses": [],
-        "listDate": "2025-10-06T04:33:02.000000Z",
-        "lastSoldPrice": 250000,
-        "lastSoldDate": "2014-08-15",
-        "daysOnMarket": 450
       },
       {
         "id": "9608206988",
@@ -7541,23 +7507,6 @@
         "lastSoldPrice": null,
         "lastSoldDate": null,
         "daysOnMarket": 1115
-      },
-      {
-        "id": "9512155324",
-        "town": "Tarrytown",
-        "address": "4 Lighthouse Lndg Unit 313, Sleepy Hollow",
-        "price": 1690000,
-        "beds": 2,
-        "baths": 3,
-        "sqft": 1633,
-        "type": "condos",
-        "status": "for_sale",
-        "link": "https://www.realtor.com/realestateandhomes-detail/4-Lighthouse-Lndg-Unit-313_Sleepy-Hollow_NY_10591_M95121-55324",
-        "openHouses": [],
-        "listDate": "2023-08-29T18:14:02.000000Z",
-        "lastSoldPrice": null,
-        "lastSoldDate": null,
-        "daysOnMarket": 1219
       }
     ],
     "Tuckahoe": [
@@ -7576,7 +7525,7 @@
         "listDate": "2026-12-11T06:43:50.000000Z",
         "lastSoldPrice": 300000,
         "lastSoldDate": "2000-10-03",
-        "daysOnMarket": 19
+        "daysOnMarket": 20
       },
       {
         "id": "9826569325",
@@ -7627,7 +7576,7 @@
         "listDate": "2026-12-08T04:47:18.000000Z",
         "lastSoldPrice": 88985,
         "lastSoldDate": "2020-03-05",
-        "daysOnMarket": 22
+        "daysOnMarket": 23
       },
       {
         "id": "3864774115",
@@ -7661,7 +7610,7 @@
         "listDate": "2026-11-04T01:04:33.000000Z",
         "lastSoldPrice": 715000,
         "lastSoldDate": "2021-03-24",
-        "daysOnMarket": 56
+        "daysOnMarket": 57
       },
       {
         "id": "3109129543",
@@ -7678,7 +7627,7 @@
         "listDate": "2026-10-31T04:18:05.000000Z",
         "lastSoldPrice": 464000,
         "lastSoldDate": "2007-02-12",
-        "daysOnMarket": 60
+        "daysOnMarket": 61
       },
       {
         "id": "4838431514",
@@ -7712,7 +7661,7 @@
         "listDate": "2026-10-20T03:16:46.000000Z",
         "lastSoldPrice": 899000,
         "lastSoldDate": "2005-05-17",
-        "daysOnMarket": 71
+        "daysOnMarket": 72
       },
       {
         "id": "3013248155",
